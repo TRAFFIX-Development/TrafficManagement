@@ -117,7 +117,7 @@ TrafficManagement/
 
 | File | Responsibility |
 |---|---|
-| `Main.java` | Program entry point; coordinates the application flow and user interaction. |
+| `Main.java` | Intended program entry point. The current file is a starter placeholder; the complete application flow and user interaction still need to be implemented. |
 | `TrafficData.java` | Stores a route's name and vehicle count. |
 | `TrafficAnalyzer.java` | Classifies a vehicle count as Low, Moderate, or Heavy. |
 | `RouteManager.java` | Compares route counts and identifies the least-congested route. |
