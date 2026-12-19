@@ -6,7 +6,7 @@ public class TrafficData {
     private int vehicleCount;
 
     public TrafficData(String routeName, int vehicleCount) {
-        if (routeName == null || routeName.isBlank()) {
+        if (routeName == null || routeName.trim().isEmpty()) {
             throw new IllegalArgumentException("Route name cannot be empty.");
         }
         if (vehicleCount < 0) {
