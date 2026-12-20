@@ -15,12 +15,12 @@
 
 TRAFFIX is developed collaboratively by the following team:
 
-| Team member | GitHub profile | Project role | GitHub access |
-|---|---|---|---|
-| Hardik Basu | [@Hbasu5](https://github.com/Hbasu5) | Contributor · Maintainer | Organization Owner · Repository Admin |
-| Rehan Mallick | [@R3y-Chan](https://github.com/R3y-Chan) | Contributor · Maintainer | Repository Admin |
-| Ahir Saha | GitHub profile pending | Contributor · Maintainer | Account and access pending |
-| Rudranil Nath | GitHub profile pending | Contributor · Maintainer | Account and access pending |
+| Team member | GitHub profile | Role |
+|---|---|---|
+| Hardik Basu | [@Hbasu5](https://github.com/Hbasu5) | Contributor · Maintainer · Organization Owner · Repository Admin |
+| Rehan Mallick | [@R3y-Chan](https://github.com/R3y-Chan) | Contributor · Maintainer · Repository Admin |
+| Ahir Saha | GitHub profile pending | Contributor · Maintainer · GitHub access pending |
+| Rudranil Nath | GitHub profile pending | Contributor · Maintainer · GitHub access pending |
 
 *GitHub profile links and repository access for Ahir Saha and Rudranil Nath will be added once their accounts are created and invited.*
 
