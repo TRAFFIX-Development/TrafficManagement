@@ -23,8 +23,6 @@ TRAFFIX is developed collaboratively by the following team:
 | Rudranil Nath | GitHub profile pending | Contributor · Maintainer · GitHub access pending |
 | Ujan Saha | [@UjanSaha123](https://github.com/UjanSaha123)  | Contributor · Maintainer |
 
-*GitHub profile links and repository access for Ahir Saha and Rudranil Nath will be added once their accounts are created and invited.*
-
 ---
 
 ## 1. Project overview
