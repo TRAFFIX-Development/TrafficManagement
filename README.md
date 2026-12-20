@@ -10,6 +10,20 @@
 | IDE | BlueJ |
 | Repository | [TRAFFIX-Development/TrafficManagement](https://github.com/TRAFFIX-Development/TrafficManagement) |
 
+
+## Project team
+
+TRAFFIX is developed collaboratively by the following team:
+
+| Team member | GitHub profile | Role |
+|---|---|---|
+| Hardik Basu | [@Hbasu5](https://github.com/Hbasu5) | Contributor · Maintainer · Organization Owner · Repository Admin |
+| Rehan Mallick | [@R3y-Chan](https://github.com/R3y-Chan) | Contributor · Maintainer · Repository Admin |
+| Ahir Saha | GitHub profile pending | Contributor · Maintainer · GitHub access pending |
+| Rudranil Nath | GitHub profile pending | Contributor · Maintainer · GitHub access pending |
+
+*GitHub profile links and repository access for Ahir Saha and Rudranil Nath will be added once their accounts are created and invited.*
+
 ---
 
 ## 1. Project overview
