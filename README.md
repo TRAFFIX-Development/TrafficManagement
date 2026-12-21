@@ -42,6 +42,13 @@ The expanded platform is intended to include:
 - Privacy and security controls across the entire application.
 
 The long-term objective is to develop a modular platform that prioritises user autonomy, local-first data handling, and transparent privacy practices.
+| Team member | GitHub profile | Role |
+|---|---|---|
+| Hardik Basu | [@Hbasu5](https://github.com/Hbasu5) | Contributor · Maintainer · Organization Owner · Repository Admin |
+| Rehan Mallick | [@R3y-Chan](https://github.com/R3y-Chan) | Contributor · Maintainer · Repository Admin |
+| Ahir Saha | [@DarkXypher](https://github.com/DarkXypher)  | Contributor · Maintainer |
+| Rudranil Nath | [@RNath](https://github.com/tapasinath88-design)  | Contributor · Maintainer |
+| Ujan Saha | [@UjanSaha123](https://github.com/UjanSaha123)  | Contributor · Maintainer |
 
 ---
 
