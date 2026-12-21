@@ -1,0 +1,112 @@
+name: Map & Routing Problem
+description: Report incorrect roads, missing landmarks, map selection issues, or unexpected routes.
+title: "[Map/Routing]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for map data, road connectivity, landmark, route-selection, and traffic-reporting problems.
+
+        For location context, provide a nearby public landmark, road name, or junction. Do not post a home address or another person's private location. Do not include credentials or API keys.
+
+  - type: checkboxes
+    id: existing-issues
+    attributes:
+      label: Existing issue check
+      options:
+        - label: I searched existing issues for this map or routing problem.
+          required: true
+
+  - type: dropdown
+    id: problem-type
+    attributes:
+      label: What kind of problem is this?
+      options:
+        - Road or lane is missing
+        - Landmark or place name is missing / incorrect
+        - Road name or road classification is incorrect
+        - A road cannot be selected on the map
+        - Route uses an unexpected road
+        - Route ignores a reported jam
+        - Route uses a reported closed road
+        - One-way or access restriction appears incorrect
+        - Zooming, panning, or map rendering problem
+        - Other map / routing problem
+    validations:
+      required: true
+
+  - type: input
+    id: public-location
+    attributes:
+      label: Approximate public area
+      description: Give a public road, landmark, or junction near the issue. Do not provide a private address.
+      placeholder: "Example: Madhyamgram Choumatha, near the main junction"
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Source (if route-related)
+      placeholder: Public place or junction used as the route origin
+    validations:
+      required: false
+
+  - type: input
+    id: destination
+    attributes:
+      label: Destination (if route-related)
+      placeholder: Public place or junction used as the destination
+    validations:
+      required: false
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What does TRAFFIX currently show?
+      description: Describe the visible map or route behaviour.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should TRAFFIX show instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the map.
+        2. Select the source and destination.
+        3. Calculate the route.
+        4. Observe the problem.
+    validations:
+      required: true
+
+  - type: input
+    id: osm-reference
+    attributes:
+      label: OSM way / node / relation reference (optional)
+      description: Add an OpenStreetMap object ID or a relevant public map link, if known.
+    validations:
+      required: false
+
+  - type: input
+    id: map-data-version
+    attributes:
+      label: Map data / extract version
+      placeholder: "Example: Madhyamgram extract, downloaded YYYY-MM-DD"
+    validations:
+      required: false
+
+  - type: upload
+    id: evidence
+    attributes:
+      label: Map screenshot or supporting evidence
+      description: A screenshot with the affected road or landmark marked is helpful. Hide personal information.
+    validations:
+      required: false

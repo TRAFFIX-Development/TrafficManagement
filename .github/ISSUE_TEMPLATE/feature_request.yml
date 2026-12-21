@@ -1,0 +1,78 @@
+name: Feature Request
+description: Suggest an improvement or a new capability for TRAFFIX.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for TRAFFIX? Explain the problem first, then describe the improvement that would help.
+
+        Please search existing issues and discussions before submitting.
+
+  - type: checkboxes
+    id: existing-ideas
+    attributes:
+      label: Existing request check
+      options:
+        - label: I searched existing issues and discussions for a similar idea.
+          required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which area would this improve?
+      options:
+        - Map and landmarks
+        - Search and place selection
+        - Route planning and optimisation
+        - Traffic and incident reporting
+        - Android user interface
+        - Accessibility
+        - Offline functionality
+        - Performance
+        - Privacy and security
+        - Developer experience
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+      description: Describe the user need or limitation. Avoid proposing a solution only.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Explain what you would like TRAFFIX to do.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Example use case
+      description: Describe when and how someone would use this feature.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Mention any workaround or alternative you have considered.
+    validations:
+      required: false
+
+  - type: upload
+    id: mockups
+    attributes:
+      label: Mockups or references
+      description: Attach sketches, screenshots, or reference material if useful.
+    validations:
+      required: false
