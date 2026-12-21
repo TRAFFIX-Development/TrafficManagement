@@ -1,0 +1,127 @@
+name: Bug Report
+description: Report a reproducible problem in TRAFFIX.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve TRAFFIX.
+
+        Before submitting, search existing issues for the same problem. Do not include passwords, access tokens, private contact details, or precise private addresses. For location-related problems, use a nearby public landmark or junction.
+
+  - type: checkboxes
+    id: existing-issues
+    attributes:
+      label: Existing issue check
+      options:
+        - label: I searched existing issues and could not find the same problem.
+          required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of TRAFFIX is affected?
+      options:
+        - Android application
+        - Map display and navigation
+        - Source and destination selection
+        - Route calculation
+        - Traffic / jam reporting
+        - Installation or build
+        - Desktop / Java application
+        - Documentation
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where did the problem occur?
+      options:
+        - Android device
+        - Windows
+        - Linux
+        - Kaggle build environment
+        - Other / not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the problem clearly. Include what you were doing when it occurred.
+      placeholder: I selected a destination, but...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: I expected TRAFFIX to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that allow the team to reproduce the problem.
+      placeholder: |
+        1. Open TRAFFIX.
+        2. Select...
+        3. Tap...
+        4. Observe...
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: TRAFFIX version / build
+      placeholder: "Example: 1.1.0 (debug)"
+    validations:
+      required: false
+
+  - type: input
+    id: os-version
+    attributes:
+      label: Operating system version
+      placeholder: "Example: Android 14, Windows 11, Ubuntu 24.04"
+    validations:
+      required: false
+
+  - type: input
+    id: device
+    attributes:
+      label: Device / model
+      placeholder: "Example: Samsung Galaxy A54"
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error messages
+      description: Paste relevant error output. Remove tokens, passwords, personal data, and private location information first.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Add any other information that may help investigate the problem.
+    validations:
+      required: false
+
+  - type: upload
+    id: attachments
+    attributes:
+      label: Screenshots or supporting files
+      description: Add screenshots or short supporting files when useful. Avoid showing personal or sensitive information.
+    validations:
+      required: false
