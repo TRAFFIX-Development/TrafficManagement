@@ -1,20 +1,47 @@
 # TRAFFIX
-### Intelligent Road Traffic & Route Management System
+### Privacy-First Urban Mobility & Social Coordination
 
-**TRAFFIX** is a Java-based, rule-driven expert system developed as a Class XI Computer Science project. It analyses manually entered vehicle counts across a set of routes, identifies congested roads, and recommends a route with the lowest reported traffic count.
+**TRAFFIX** is an evolving software project that aims to combine urban mobility, geographic exploration, pseudonymous social connectivity, and consent-based location sharing.
 
-| Project detail | Information |
+Initially developed as a Class XI Computer Science project, TRAFFIX is expanding beyond its original Java-based traffic management system into a modular, privacy-focused Android platform initially centred on Kolkata, India.
+
+The project is built around a central principle: **users should remain in control of their identity, connections, and location information.**
+
+---
+
+## Project Status
+
+| Project Detail | Information |
 |---|---|
-| Status | In development |
-| Language | Java |
-| IDE | BlueJ |
+| Project | TRAFFIX |
+| Development | Active |
+| Original implementation | Java |
+| Original IDE | BlueJ |
+| Expanded platform | Android |
+| Initial geographic focus | Kolkata, India |
+| Architecture | Modular, privacy-first |
 | Repository | [TRAFFIX-Development/TrafficManagement](https://github.com/TRAFFIX-Development/TrafficManagement) |
 
+> **Development status:** The existing Java project is the current educational foundation. The expanded Android platform and its associated systems are under planning and development. Features described as planned are not necessarily implemented.
 
-## Project team
+---
 
-TRAFFIX is developed collaboratively by the following team:
+## Project Vision
 
+TRAFFIX aims to provide a platform where users can explore their surroundings, connect with friends, share location information with explicit consent, and coordinate temporary group activities.
+
+The expanded platform is intended to include:
+
+- An interactive map initially focused on Kolkata.
+- Pseudonymous user profiles.
+- Friend requests and social connectivity.
+- Independently controlled location sharing.
+- Temporary group coordination.
+- Direct communication where technically feasible.
+- Relay fallback when direct communication is unavailable.
+- Privacy and security controls across the entire application.
+
+The long-term objective is to develop a modular platform that prioritises user autonomy, local-first data handling, and transparent privacy practices.
 | Team member | GitHub profile | Role |
 |---|---|---|
 | Hardik Basu | [@Hbasu5](https://github.com/Hbasu5) | Contributor · Maintainer · Organization Owner · Repository Admin |
@@ -25,51 +52,217 @@ TRAFFIX is developed collaboratively by the following team:
 
 ---
 
-## 1. Project overview
+# 1. Project Evolution
 
-TRAFFIX demonstrates how a simple expert system can use predefined rules and user-provided information to support a routing decision.
+TRAFFIX has two connected stages of development.
 
-The system is designed to:
-- Accept vehicle counts for multiple routes.
-- Classify each route by traffic density.
-- Identify routes experiencing heavy congestion.
-- Display less-congested alternatives.
-- Recommend the route with the lowest reported vehicle count.
-- Recalculate recommendations when the user enters updated traffic information.
+### Stage 1: Original Java Project
 
-> **Scope:** This is an educational simulation. It uses manually entered vehicle counts and fixed thresholds. It does not use live traffic feeds, GPS, maps, sensors, journey-time estimates, or real-time navigation services. A lower vehicle count is only the project's simple route-selection indicator.
+TRAFFIX originated as a Java-based, rule-driven expert system for a Class XI Computer Science project.
 
-## 2. Traffic classification rules
+The original system uses manually entered vehicle counts to classify traffic conditions and recommend a route based on the lowest reported vehicle count.
 
-The thresholds below are taken from the school project brief:
+Its educational objectives include:
 
-| Number of vehicles | Traffic condition |
+- Applying predefined rules.
+- Processing user-provided traffic information.
+- Classifying congestion.
+- Comparing multiple routes.
+- Generating simple route recommendations.
+
+**Technology:** Java and BlueJ.
+
+### Stage 2: Expanded TRAFFIX Platform
+
+The expanded vision introduces an Android-based mobility and social coordination platform.
+
+It builds upon the project's original traffic-management identity while introducing geographic interfaces, social connectivity, consent-based location sharing, and temporary group coordination.
+
+The expanded platform is being designed as a modular system rather than an extension of the original Java classes.
+
+---
+
+# 2. Original Traffic Management System
+
+The current Java foundation uses predefined traffic classification rules.
+
+## Traffic Classification
+
+| Number of Vehicles | Traffic Condition |
 |---:|---|
-| 0–30 | Low traffic |
-| 31–70 | Moderate traffic |
-| Above 70 | Heavy traffic |
+| 0–30 | Low |
+| 31–70 | Moderate |
+| Above 70 | Heavy |
 
-## 3. Example
+These thresholds originate from the original school project brief.
 
-Sample input from the project brief:
+## Example
 
-| Route | Vehicles entered | Traffic condition |
+| Route | Vehicle Count | Classification |
 |---|---:|---|
 | Route A | 85 | Heavy |
 | Route B | 45 | Moderate |
 | Route C | 20 | Low |
 | Route D | 95 | Heavy |
 
-**Recommended route:** Route C  
+**Recommended route:** Route C
+
 **Reported vehicle count:** 20
 
-The recommendation is based on the lowest vehicle count among the entered routes.
+The recommendation is based on the lowest manually reported vehicle count.
+
+### Important Limitations
+
+The original Java implementation:
+
+- Uses manually entered vehicle counts.
+- Uses fixed traffic classification thresholds.
+- Does not consume live traffic feeds.
+- Does not use GPS or geographic maps.
+- Does not use traffic sensors.
+- Does not calculate journey-time estimates.
+- Does not provide real-time navigation.
+
+A lower vehicle count is a simplified selection indicator, not a guarantee of a faster journey.
 
 ---
 
-## 4. Repository structure
+# 3. Expanded Platform Architecture
 
-Each top-level folder has a specific purpose. Please place new files in the appropriate location so the project remains easy for all team members to understand.
+TRAFFIX is designed around several independent components.
+
+## AEGIS - Privacy & Trust Architecture
+
+AEGIS is the cross-cutting privacy and security architecture responsible for establishing and enforcing security requirements throughout TRAFFIX.
+
+Its responsibilities include:
+
+- Authentication requirements.
+- Access-control enforcement.
+- Consent validation.
+- Location-sharing permissions.
+- Data protection.
+- Secure communication requirements.
+- Permission revocation.
+- Session expiry.
+- Security testing requirements.
+
+AEGIS applies across the application and its subsystems.
+
+It is not a separate social feature.
+
+## MERIDIAN - Social Coordination & Party Systems
+
+MERIDIAN is the subsystem responsible for temporary group coordination and Party Mode.
+
+Planned capabilities include:
+
+- Party creation.
+- Invitations.
+- Joining and leaving parties.
+- Host and participant roles.
+- Shared destinations.
+- Group coordination.
+- Treasure-hunt activities.
+- Temporary session management.
+
+Party membership does not automatically grant location-sharing permission.
+
+Participants retain control over their own location permissions.
+
+## Communication Infrastructure
+
+TRAFFIX requires communication infrastructure to exchange information between users.
+
+The intended approach is:
+
+1. Prefer direct device-to-device communication where feasible.
+2. Use authorised relay infrastructure when direct connectivity is unavailable or impractical.
+3. Protect communication against interception and tampering.
+4. Minimise the information accessible to relay infrastructure.
+
+The relay should forward encrypted payloads without requiring plaintext location information.
+
+However, network metadata such as IP addresses, connection timing, and traffic volume may remain visible.
+
+**The final communication infrastructure design, protocols, and service name remain undecided.**
+
+---
+
+# 4. Core Features
+
+The following describes the expanded platform's intended capabilities, not a claim that they are already operational.
+
+| Feature | Description | Status |
+|---|---|---|
+| Kolkata Map | Geographic exploration and map interaction | Planned |
+| Route Visualisation | Display geographic routes | Planned |
+| Pseudonymous Identity | User-selected display usernames | Planned |
+| Friends System | Friend requests and connection management | Planned |
+| Location Sharing | Explicit, recipient-specific sharing | Planned |
+| Permission Controls | Independent send and receive permissions | Planned |
+| MERIDIAN | Temporary group coordination | Planned |
+| Direct Communication | Device-to-device communication | Under investigation |
+| Relay Fallback | Protected communication through infrastructure | Proposed |
+| AEGIS | Privacy and security enforcement architecture | Design documented |
+
+---
+
+# 5. Privacy Philosophy
+
+Privacy is a foundational requirement of TRAFFIX.
+
+The platform is being designed around the following principles:
+
+### Pseudonymous Identity
+
+Users should be able to choose their own display usernames.
+
+Public-facing usernames should remain separate from internal account identifiers and authentication credentials.
+
+Real names should not be mandatory for ordinary public-facing profiles.
+
+### Explicit Consent
+
+Users independently control whether they send and receive location information.
+
+Being friends with another user does not automatically grant location access.
+
+### Revocable Location Sharing
+
+Users should be able to:
+
+- Select authorised recipients.
+- Enable or disable outgoing sharing.
+- Control incoming location visibility.
+- Limit sharing duration.
+- Revoke permissions.
+
+### Local-First Data Handling
+
+The architecture prioritises device-side data handling where practical.
+
+Permanent centralised location history is not the default design.
+
+### Minimal Infrastructure Access
+
+Communication infrastructure should receive only the information required to perform its function.
+
+Relay infrastructure should not require plaintext access to sensitive location information.
+
+### Transparency
+
+Privacy policies, data-handling rules, and security requirements are documented separately.
+
+See the [`policies/`](policies/) and [`security/`](security/) directories.
+
+---
+
+# 6. Repository Structure
+
+The repository contains the original Java project alongside documentation for the expanded platform.
+
+The following tree describes the documented repository organisation. It is not a claim that the Android application or all planned infrastructure modules already exist.
 
 ```text
 TrafficManagement/
@@ -79,173 +272,255 @@ TrafficManagement/
 │
 ├── docs/
 │   ├── algorithm.md
-│   └── design.md
+│   ├── design.md
+│   ├── PROJECT_OVERVIEW.md
+│   ├── ARCHITECTURE.md
+│   ├── ROADMAP.md
+│   ├── TEAM_ROLES.md
+│   └── DECISIONS.md
 │
-├── src/
-│   ├── Main.java
-│   ├── TrafficData.java
-│   ├── TrafficAnalyzer.java
-│   └── RouteManager.java
+├── security/
+│   ├── SECURITY_ARCHITECTURE.md
+│   ├── THREAT_MODEL.md
+│   ├── DATA_HANDLING.md
+│   ├── INCIDENT_RESPONSE.md
+│   └── INCIDENT_REPORT.md
 │
-├── tests/
-│   └── test-cases.md
+├── policies/
+│   ├── PRIVACY_POLICY.md
+│   ├── LOCATION_SHARING_POLICY.md
+│   ├── ACCESS_CONTROL.md
+│   └── ACCEPTABLE_USE.md
 │
-├── .gitignore
+├── app/
+│   ├──src/
+│   │  ├── Main.java
+│   │  ├── TrafficData.java
+│   │  ├── TrafficAnalyzer.java
+│   │  └── RouteManager.java
+│   │
+│   └── tests/
+│       └── test-cases.md
+│
+├── .gitignore  
 ├── CONTRIBUTING.md
 ├── LICENSE.md
 ├── README.md
 └── SECURITY.md
 ```
 
-### `.github/` — GitHub configuration
+The expanded Android application structure will be documented when its implementation and directory structure are established.
 
-**Purpose:** Repository-level templates and collaboration configuration.
+## Repository Directory Reference
 
-**What belongs here:**
-- Pull Request templates.
-- Issue templates.
-- GitHub Actions workflows, if the team adds automation later.
-- `CODEOWNERS`, if the team later wants to assign reviewers by file path.
+| Path | Responsibility |
+|---|---|
+| `.github/` | GitHub templates and repository configuration |
+| `docs/` | Project documentation and architectural decisions |
+| `security/` | Internal security architecture, threat modelling, and incident procedures |
+| `policies/` | Privacy, location-sharing, access-control, and acceptable-use policies |
+| `src/` | Original Java application source code |
+| `tests/` | Test cases and expected results |
 
-**Current file:** `.github/PULL_REQUEST_TEMPLATE.md` provides a common format for PR descriptions.
-
-**Do not put:** Java application code, school-project notes, or test-case records here.
-
-### `docs/` — Project documentation
-
-**Purpose:** Explain how TRAFFIX is planned and how its logic is supposed to work.
-
-**What belongs here:**
-- `algorithm.md` — step-by-step algorithm from the school brief, including agreed changes.
-- `design.md` — class responsibilities, program flow, design decisions, and agreed method/class interfaces.
-- Future flowcharts, diagrams, and other project documentation.
-
-**Use this folder when:** You are changing the written explanation, algorithm, design, or diagrams without changing the Java implementation.
-
-**Do not put:** `.java` source files or test-result tables that belong in `tests/`.
-
-### `src/` — Java source code
-
-**Purpose:** Contains the Java classes that make up the TRAFFIX application and are opened, compiled, and tested in BlueJ.
+## Original Java Source Files
 
 | File | Responsibility |
 |---|---|
-| `Main.java` | Intended program entry point. The current file is a starter placeholder; the complete application flow and user interaction still need to be implemented. |
-| `TrafficData.java` | Stores a route's name and vehicle count. |
-| `TrafficAnalyzer.java` | Classifies a vehicle count as Low, Moderate, or Heavy. |
-| `RouteManager.java` | Compares route counts and identifies the least-congested route. |
+| `Main.java` | Intended application entry point; currently a starter placeholder |
+| `TrafficData.java` | Stores route names and vehicle counts |
+| `TrafficAnalyzer.java` | Classifies traffic conditions |
+| `RouteManager.java` | Compares route counts and identifies the least-congested route |
 
-**What belongs here:**
-- New or updated `.java` classes.
-- Methods that implement input, classification, reporting, route selection, and update handling.
-- Small code refactors directly related to the application.
+The current manual test cases are maintained in `tests/test-cases.md`. They are not yet an automated JUnit test suite.
 
-**Use this folder when:** You are changing what the Java program does.
+## Important Root Files
 
-**Before opening a PR:** Open the project in BlueJ, compile the classes, run the relevant program path, and report what you tested.
-
-### `tests/` — Test cases and expected results
-
-**Purpose:** Record how the team checks that TRAFFIX behaves as intended.
-
-**Current file:** `test-cases.md`.
-
-**What belongs here:**
-- Sample route inputs and expected traffic classifications.
-- Boundary checks for 0, 30, 31, 70, and 71 vehicles.
-- Invalid-input cases, such as negative counts or non-numeric input.
-- Route-selection and equal-count/tie cases.
-- Updated-traffic scenarios.
-- Actual results observed during manual testing.
-
-**Use this folder when:** You are adding or correcting test scenarios, expected outputs, or test records.
-
-**Note:** The current tests are documented test cases for manual checking in BlueJ; this folder is not yet an automated JUnit test suite.
-
-### Root-level files
-
-| File | Purpose |
+| File | Responsibility |
 |---|---|
-| `README.md` | Project introduction, structure, and contributor guide. |
-| `CONTRIBUTING.md` | Team workflow and contribution rules. |
-| `LICENSE.md` | Licence terms for reuse and distribution. |
-| `SECURITY.md` | Responsible vulnerability-reporting guidance. |
-| `.gitignore` | Files Git should not track. |
+| `README.md` | Project introduction and documentation index |
+| `CONTRIBUTING.md` | Contribution and collaboration guidelines |
+| `LICENSE.md` | Project licence |
+| `SECURITY.md` | Public vulnerability-reporting policy |
+| `.gitignore` | Files excluded from Git tracking |
 
 ---
 
-## 5. How to create a Pull Request for one specific folder
+# 7. Getting Started
 
-A Pull Request (PR) proposes changes from your working branch into `main`. **To make a PR for a particular folder, keep that branch's changes limited to the folder you are working on.**
+## Original Java Project
 
-### Choose the right branch name
+The existing educational implementation uses Java and BlueJ.
 
-| Your task | Example branch name | Files you should normally change |
+### Requirements
+
+- Java Development Kit (JDK).
+- BlueJ IDE.
+- Git (optional, for repository collaboration).
+
+### Setup
+
+1. Clone or download the repository.
+2. Open the project in BlueJ.
+3. Inspect the classes inside `src/`.
+4. Compile the available Java classes.
+5. Review the documented test cases in `tests/test-cases.md`.
+
+```bash
+git clone https://github.com/TRAFFIX-Development/TrafficManagement.git
+```
+
+**Note:** `Main.java` is currently documented as a starter placeholder. The complete application flow and user interaction are still under development.
+
+The expanded Android application does not yet have a published setup or installation procedure.
+
+---
+
+# 8. Development Roadmap
+
+Development is divided into phases to keep implementation manageable.
+
+| Phase | Development Area | Status |
 |---|---|---|
-| Update an algorithm or design note | `docs/update-algorithm` | `docs/**` |
-| Add or fix Java functionality | `src/add-traffic-input` | `src/**` |
-| Add test scenarios | `tests/add-boundary-cases` | `tests/**` |
-| Change a PR template or workflow | `chore/update-github-template` | `.github/**` |
+| 0 | Project foundation and documentation | In progress |
+| 1 | Android application foundation | Planned |
+| 2 | Map and geographic interface | Planned |
+| 3 | Identity and social connectivity | Planned |
+| 4 | AEGIS security integration | Design documented |
+| 5 | Consent-based location sharing | Planned |
+| 6 | Communication infrastructure | Under investigation |
+| 7 | MERIDIAN Party Mode | Planned |
+| 8 | Integration and quality assurance | Planned |
+| 9 | Release preparation | Planned |
 
-### Step-by-step workflow (GitHub Desktop)
-
-1. **Synchronise first:** Open GitHub Desktop, select the TRAFFIX repository, switch to `main`, click **Fetch origin**, then **Pull origin**.
-2. **Create a branch:** Select **Branch → New Branch**. Use a descriptive name from the table above. Create it from the updated `main`.
-3. **Work in the correct folder:** Edit only the files needed for your task. For example, a documentation-only task should change files under `docs/`, not Java files under `src/`.
-4. **Test or check your work:**
-   - For `src/`: compile and run the relevant classes in BlueJ.
-   - For `tests/`: check that each test has clear input and expected output.
-   - For `docs/`: check headings, links, filenames, and technical accuracy.
-   - For `.github/`: check that the template or workflow matches the team's process.
-5. **Commit:** In GitHub Desktop, review the changed-file list. Select only the files relevant to this task. Use a clear message, such as `docs: clarify algorithm steps`, `feat: add route input`, or `test: add traffic boundary cases`.
-6. **Publish:** Click **Publish branch** (or **Push origin** if the branch was already published).
-7. **Open the PR:** Click **Create Pull Request** in GitHub Desktop, or open the repository on GitHub and select **Pull requests → New pull request**.
-8. **Check the comparison:** Set the base to `main` and compare it with your feature branch.
-9. **Check “Files changed”:** Confirm that the changed paths are only in the intended folder. If unrelated files appear, remove those changes from the branch or split them into a separate PR.
-10. **Describe and request review:** Explain the change, mention the related Issue (if any), state what you tested, and request a review from a teammate.
-11. **Merge after approval:** The protected `main` branch requires a Pull Request and an approving review. Merge only after the review and checks are complete.
-
-### Example: a PR only for `docs/`
-
-Suppose you are correcting the algorithm description:
-
-- Branch: `docs/update-algorithm`
-- File edited: `docs/algorithm.md`
-- Commit message: `docs: clarify traffic classification steps`
-- Base branch: `main`
-- Compare branch: `docs/update-algorithm`
-- Files changed should show: `docs/algorithm.md` only.
-
-The PR title could be: **`docs: update traffic-management algorithm`**.
-
-### Can a PR include more than one folder?
-
-Yes. GitHub allows it, but keep a PR focused on one related task. Sometimes a code change and its directly related test update belong together; explain both in the PR description. Do not split a single change artificially if doing so would make it difficult to review.
-
-> GitHub does not automatically restrict a PR to one directory just because of its branch name. The contributor must check the **Files changed** tab. Folder-based reviewer rules can be added later with `CODEOWNERS` if the team needs them.
+For detailed milestones and completion criteria, see [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
 ---
 
-## 6. Contribution rules
+# 9. Documentation
 
-- Read [CONTRIBUTING.md](CONTRIBUTING.md) before starting.
-- Check the open [Issues](https://github.com/TRAFFIX-Development/TrafficManagement/issues) and coordinate task ownership with the team.
-- Use your own GitHub account; never share account credentials.
-- Create a feature branch from the latest `main`.
-- Keep PRs focused and review the changed-file list before submitting.
-- Do not push directly to `main`.
-- Never commit passwords, API keys, or personal information.
+TRAFFIX maintains separate documentation for its architecture, development process, security requirements, and user policies.
 
-## 7. Project documents
+### Project Documentation
 
-- [Algorithm](docs/algorithm.md)
-- [Design notes](docs/design.md)
-- [Manual test cases](tests/test-cases.md)
-- [Contribution guidelines](CONTRIBUTING.md)
-- [Security policy](SECURITY.md)
-- [License](LICENSE.md)
+- [Project Overview](docs/PROJECT_OVERVIEW.md)
+- [System Architecture](docs/ARCHITECTURE.md)
+- [Development Roadmap](docs/ROADMAP.md)
+- [Team Roles](docs/TEAM_ROLES.md)
+- [Architecture Decisions](docs/DECISIONS.md)
+- [Original Algorithm](docs/algorithm.md)
+- [Original Design Notes](docs/design.md)
+
+### Security Documentation
+
+- [Public Security Policy](SECURITY.md)
+- [Security Architecture](security/SECURITY_ARCHITECTURE.md)
+- [Threat Model](security/THREAT_MODEL.md)
+- [Data Handling](security/DATA_HANDLING.md)
+- [Incident Response](security/INCIDENT_RESPONSE.md)
+- [Incident Report Template](security/INCIDENT_REPORT.md)
+
+### Privacy and Usage Policies
+
+- [Privacy Policy](policies/PRIVACY_POLICY.md)
+- [Location Sharing Policy](policies/LOCATION_SHARING_POLICY.md)
+- [Access Control](policies/ACCESS_CONTROL.md)
+- [Acceptable Use](policies/ACCEPTABLE_USE.md)
+
+### Contribution and Testing
+
+- [Contribution Guidelines](CONTRIBUTING.md)
+- [Manual Test Cases](tests/test-cases.md)
 
 ---
 
-**TRAFFIX Development**  
-*Class XI Computer Science · Expert System for Road-Traffic Management*
+# 10. Contributing
+
+Contributions are welcome from the TRAFFIX development team.
+
+Before contributing:
+
+1. Read [`CONTRIBUTING.md`](CONTRIBUTING.md).
+2. Check existing issues and coordinate the task with the team.
+3. Create a feature branch from the latest `main`.
+4. Keep changes focused and relevant.
+5. Test the changes before submitting.
+6. Open a Pull Request for review.
+
+Direct pushes to `main` are not part of the project's contribution workflow.
+
+All contributors are expected to follow the project's security and privacy requirements.
+
+For vulnerability reports, follow [`SECURITY.md`](SECURITY.md) rather than opening a public issue containing sensitive details.
+
+---
+
+# 11. Development Principles
+
+TRAFFIX follows these development principles:
+
+- Modular architecture.
+- Clear separation of responsibilities.
+- Privacy by design.
+- Least-privilege access.
+- Explicit and revocable consent.
+- Local-first data handling.
+- Secure communication.
+- Maintainable code.
+- Documented architectural decisions.
+- Testing and review before integration.
+
+No feature should be described as operational until it has been implemented and verified.
+
+---
+
+# 12. Limitations and Transparency
+
+TRAFFIX is an actively evolving project.
+
+The expanded platform is not yet a production-ready navigation or location-sharing service.
+
+The project does not currently claim:
+
+- Guaranteed real-time location delivery.
+- Universal direct device connectivity.
+- Complete anonymity.
+- Zero collection of technical metadata.
+- Fully implemented end-to-end encryption.
+- A completed independent security audit.
+- A production-ready Android application.
+
+The documentation describes intended architecture and development requirements. Actual implementation status must be verified separately.
+
+---
+
+# 13. Project Team
+
+TRAFFIX is developed collaboratively by the following contributors:
+
+| Team Member | GitHub Profile | Repository Role |
+|---|---|---|
+| Hardik Basu | [@Hbasu5](https://github.com/Hbasu5) | Contributor · Maintainer · Organization Owner · Repository Admin |
+| Rehan Mallick | [@R3y-Chan](https://github.com/R3y-Chan) | Contributor · Maintainer · Repository Admin |
+| Ahir Saha | [@DarkXypher](https://github.com/DarkXypher) | Contributor · Maintainer |
+| Rudranil Nath | [@tapasinath88-design](https://github.com/tapasinath88-design) | Contributor · Maintainer · GitHub access pending |
+| Ujan Saha | [@UjanSaha123](https://github.com/UjanSaha123) | Contributor · Maintainer |
+
+Module ownership and active responsibilities are maintained separately in [`docs/TEAM_ROLES.md`](docs/TEAM_ROLES.md).
+
+---
+
+# 14. Project Information
+
+**Repository:** [TRAFFIX-Development/TrafficManagement](https://github.com/TRAFFIX-Development/TrafficManagement)
+
+**Issues:** [Report a bug or propose a feature](https://github.com/TRAFFIX-Development/TrafficManagement/issues)
+
+**Security:** See [`SECURITY.md`](SECURITY.md) for private vulnerability reporting.
+
+**Licence:** See [`LICENSE.md`](LICENSE.md).
+
+---
+
+**TRAFFIX Development Team**
+
+*Building a more privacy-conscious approach to urban mobility and social coordination.*
