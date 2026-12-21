@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & Team Discussion
+    url: https://github.com/TRAFFIX-Development/TrafficManagement/discussions
+    about: Ask questions, discuss ideas, and coordinate work that is not yet a confirmed bug or feature request.
