@@ -47,7 +47,7 @@ The long-term objective is to develop a modular platform that prioritises user a
 | Hardik Basu | [@Hbasu5](https://github.com/Hbasu5) | Contributor · Maintainer · Organization Owner · Repository Admin |
 | Rehan Mallick | [@R3y-Chan](https://github.com/R3y-Chan) | Contributor · Maintainer · Repository Admin |
 | Ahir Saha | [@DarkXypher](https://github.com/DarkXypher)  | Contributor · Maintainer |
-| Rudranil Nath | [@RNath](https://github.com/tapasinath88-design)  | Contributor · Maintainer |
+| Rudranil Nath | [@rnath-88](https://github.com/rnath-88)  | Contributor · Maintainer |
 | Ujan Saha | [@UjanSaha123](https://github.com/UjanSaha123)  | Contributor · Maintainer |
 
 ---
